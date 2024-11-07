@@ -34,7 +34,7 @@ general overview about project and technologies and the API structure.
   | [Make review](https://github.com/fadihamad40984/rentitout-backend/wiki/Make-review) | POST |  add feedback about rental |
   | [Add location](https://github.com/fadihamad40984/rentitout-backend/wiki/Add-location) | POST  | admin add new location to rent from it |
   | [Get locations](https://github.com/fadihamad40984/rentitout-backend/wiki/Get-locations) | GET  | return a specific location  |
-  | [Get all reviews](https://github.com/MalikTAli/furniture-store/wiki/Get-all-reviews) | GET |  return all review from users |
+  | [Get all reviews](https://github.com/fadihamad40984/rentitout-backend/wiki/Get-all-reviews) | GET |  return all review from users |
   | [Get all renter](https://github.com/MalikTAli/furniture-store/wiki/Get-all-renter) |  GET | return all rentals from rental table |
   
 
