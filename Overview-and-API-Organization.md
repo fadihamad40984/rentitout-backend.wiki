@@ -22,7 +22,7 @@ general overview about project and technologies and the API structure.
   | [Verify Email](https://github.com/MalikTAli/furniture-store/wiki/Verify-Email) | POST | verify user email when signup |
   | [Login](https://github.com/fadihamad40984/rentitout-backend/wiki/Login) | POST | user sign in |
   | [Get user](https://github.com/fadihamad40984/rentitout-backend/wiki/Get-user) | GET |  return user |
-  | [Update user](https://github.com/MalikTAli/furniture-store/wiki/Update-user) | PUT | update user info(phone number)  |
+  | [Update user](https://github.com/fadihamad40984/rentitout-backend/wiki/Update-user) | PUT | update user info(phone number)  |
   | [Create car](https://github.com/MalikTAli/furniture-store/wiki/Create-car) | POST |  add new car to platform |
   | [Get all available cars](https://github.com/MalikTAli/furniture-store/wiki/Get-all-available-cars) | GET  |  return all available cars |
   | [Get a car by its ID](https://github.com/MalikTAli/furniture-store/wiki/Get-a-car-by-its-ID) | GET |  return a single car |
