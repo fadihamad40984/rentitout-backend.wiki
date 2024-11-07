@@ -29,7 +29,7 @@ general overview about project and technologies and the API structure.
   | [Update a car](https://github.com/fadihamad40984/rentitout-backend/wiki/Update-a-car) |  PUT | update rent car price |
   | [Delete a car](https://github.com/fadihamad40984/rentitout-backend/wiki/Delete-a-car) | DELETE |  delete a specific car |
   | [Create a Rental](https://github.com/fadihamad40984/rentitout-backend/wiki/Create-a-Rental) | POST  |  add car to rental table  |
-  | [Fetch Rentals by User](https://github.com/MalikTAli/furniture-store/wiki/Fetch-Rentals-by-User) | GET  | return what user rent |
+  | [Fetch Rentals by User](https://github.com/fadihamad40984/rentitout-backend/wiki/Fetch-Rentals-by-User) | GET  | return what user rent |
   | [Update Rental Status](https://github.com/MalikTAli/furniture-store/wiki/Update-Rental-Status) | PATCH |  update rental status  |
   | [Make review](https://github.com/MalikTAli/furniture-store/wiki/Make-review) | POST |  add feedback about rental |
   | [Add location](https://github.com/MalikTAli/furniture-store/wiki/Add-location) | POST  | admin add new location to rent from it |
