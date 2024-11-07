@@ -18,7 +18,7 @@ general overview about project and technologies and the API structure.
 * ### **API Structure:**
   | API name | method | comment |
   | ---| --- | --- |
-  | [Register_new_user](https://github.com/MalikTAli/furniture-store/wiki/Register_new_user)  | POST | to add new user  |
+  | [Register_new_user](https://github.com/fadihamad40984/rentitout-backend/wiki/Register_new_user)  | POST | to add new user  |
   | [Verify Email](https://github.com/MalikTAli/furniture-store/wiki/Verify-Email) | POST | verify user email when signup |
   | [Login](https://github.com/MalikTAli/furniture-store/wiki/Login) | POST | user sign in |
   | [Get user](https://github.com/MalikTAli/furniture-store/wiki/Get-user) | GET |  return user |
